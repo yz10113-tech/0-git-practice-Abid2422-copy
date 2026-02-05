@@ -8,5 +8,7 @@ I think this perspective is valuable because it helps shift the focus from “wh
 
 ## Comment from Ruby
 
+#Editor Ruby Zhang, yz10113-tech
+
 I like how this article frames software engineering as more than just coding. 
 The emphasis on process, maintainability, and teamwork matches what we are practicing with Git workflows in this class.
